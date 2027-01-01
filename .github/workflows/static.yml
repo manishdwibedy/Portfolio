@@ -48,9 +48,9 @@ jobs:
         uses: actions/configure-pages@v5
         
       - name: Copy PDF documents
-          run: |
-            mkdir -p dist
-            cp ./*.pdf ./dist/
+        run: |
+          mkdir -p dist
+          cp ./*.pdf ./dist/
             
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
