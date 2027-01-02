@@ -43,6 +43,21 @@ jobs:
 
       - name: Build project
         run: npm run build
+        
+      - name: Debug robots.txt
+        run: |
+          echo "=== Source robots.txt ==="
+          cat robots.txt || true
+      
+          echo "=== Public robots.txt ==="
+          cat public/robots.txt || true
+      
+          echo "=== Dist robots.txt ==="
+          cat dist/robots.txt || true
+      
+          echo "=== All robots.txt files ==="
+          find . -name robots.txt -not -path './node_modules/*'
+          
       - name: Verify build output
         run: |
           echo "Build output:"
