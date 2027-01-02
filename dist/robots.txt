@@ -3,7 +3,7 @@ User-agent: *
 Allow: /
 
 # Sitemap location
-Sitemap: https://www.manishd.dev/sitemap.xml
+Sitemap: https://manishd.dev/sitemap.xml
 
 # Disallow private/admin directories (if any)
 Disallow: /cgi-bin/
