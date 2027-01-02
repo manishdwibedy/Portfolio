@@ -43,7 +43,13 @@ jobs:
 
       - name: Build project
         run: npm run build
-
+      - name: Verify build output
+        run: |
+          echo "Build output:"
+          ls -la dist/
+          echo "SEO files:"
+          find dist -maxdepth 2 \( -name "robots.txt" -o -name "sitemap.xml" \)
+        
       - name: Setup Pages
         uses: actions/configure-pages@v5
         
